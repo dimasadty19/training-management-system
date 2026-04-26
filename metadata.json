@@ -1,0 +1,5 @@
+{
+  "name": "Training Management System",
+  "description": "A professional CRUD application for managing training sessions, trainers, and locations with a modern dashboard interface.",
+  "requestFramePermissions": []
+}
